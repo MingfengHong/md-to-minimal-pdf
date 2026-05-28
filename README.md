@@ -2,6 +2,8 @@
 
 将 Markdown 技术教程转换为排版精美的 PDF 文档。基于 HTML + CSS + Paged.js 工作流，提供瑞士极简风格的封面、目录页、章节分页、三线表、代码块跨页、页眉页脚等完整排版系统。
 
+![预览](assets/preview.png)
+
 ## 快速开始
 
 ```bash
